@@ -13,6 +13,8 @@ Compounds in this class are thought to interact with IRAK4 in the following way:
 
 Interestingly only IRAKs have the Tyr gatekeeper, and only about 15% of kinases have an aromatic gatekeeper. To judge the selectivity of these compounds, several members of this series have been evaluated in a kinome scan to determine their S10 values, i.e. what % of the human non-mutant kinases are inhibited at >90% at a given concentration (here, 1 uM). For example, PFE-PKIS 5 (not in the original [Pfizer paper](https://pubmed.ncbi.nlm.nih.gov/24726805/)) was found to inhibit 8% of the kinases evaluated.
 
+<a href="url"><img src="https://github.com/mattodd/SGC_Sandbox/blob/master/PKIS5%20Original%20Pfizer%20Kinome%20Scans.png?raw=true" align="centre" height="300" ></a>
+
 # Opportunity
 
 * PFE-PKIS 5 is inhibiting several kinases that are understudied, according to the [Illuminating the Druggable Genome (IDG) Project](https://druggablegenome.net/IDGProteinList). These include (numbers are "percent of control"):
