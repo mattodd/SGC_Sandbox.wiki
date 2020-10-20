@@ -2,3 +2,5 @@
 
 [Discovery of the indoloquinoline series by Pfizer](https://pubmed.ncbi.nlm.nih.gov/24726805/).
 
+The living version of the paper for SGC-CNP1 is at [https://tinyurl.com/SGC-CNP1](https://docs.google.com/document/d/1G9Ybu5IfIEHgj1MTfXzuZN4CTvBU90c-bJXajRnBpxU/edit?usp=sharing).
+
