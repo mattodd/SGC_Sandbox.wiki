@@ -1,4 +1,4 @@
-This is the wiki for the SGC Chemical Networks Project 1 (SGC-CNP1), PKIS5.
+This is the wiki for the SGC Chemical Networks Project 1 (SGC-CNP1).
 
 The wiki can be edited by anyone. The current superuser is @mattodd.
 
