@@ -17,13 +17,13 @@ Interestingly only IRAKs have the Tyr gatekeeper, and only about 15% of kinases 
 
 * PFE-PKIS 5 is inhibiting several kinases that are understudied, according to the [Illuminating the Druggable Genome (IDG) Project](https://druggablegenome.net/IDGProteinList). These include (numbers are "percent of control"):
 
-STK17B = 0.3
-MKNK2 = 0.6
-PHKG2 = 0.8
-STK17A = 1.3
-PHKG1 = 4.5
-HIPK1 = 5.6
-HIPK3 = 5.8
+STK17B = 0.3  
+MKNK2 = 0.6  
+PHKG2 = 0.8  
+STK17A = 1.3  
+PHKG1 = 4.5  
+HIPK1 = 5.6  
+HIPK3 = 5.8  
 
 * Some targets of PFE-PKIS 5 are not covered by compounds in the [KCGS](https://www.sgc-unc.org/kcgs), an openly available set of kinase inhibitors that covers about half of the human kinome. These include IRAK4 (PoC 0.1), ULK2 (0.8), MYLK4 (1) and BUB1 (5.7). Inclusion in the KCGS requires potency < 100 nM on the kinase of interest and S10 (1 𝜇M) < 0.04. 
 * New medicinal chemistry efforts around this scaffold should identify useful tools for some of these understudies targets as well as future compounds for the KCGS that will benefit future researchers.
@@ -32,5 +32,8 @@ HIPK3 = 5.8
 
 # Project Aims
 
-* Synthetic chemistry given in kind by the community (that means you!)
-* Biological evaluation given in kind by the SGC (kinase panel evaluation by Stefan Knapp in Frankfurt, 
+Synthetic chemistry given in kind by the community (that means you!). Biological evaluation given in kind by the SGC:
+
+* kinase panel evaluation via thermal shift assay ("differential scanning fluorimetry" or DSF) by Stefan Knapp in Frankfurt and using kinomescan (both these?)
+* Nanobret assays on hits by David Drewry in Chapel Hill.
+
