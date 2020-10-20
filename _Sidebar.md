@@ -12,6 +12,8 @@
 ### Synthetic Chemistry
 [[Synthetic Chemistry Overview]]
 
+[[Surrounding Chemical Space]]
+
 [[Desirable Compounds Not Yet Synthesised]]
 
 ### Sources of Data
